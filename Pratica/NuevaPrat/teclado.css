@@ -1,0 +1,21 @@
+#catchkey {
+    /* el ancho */
+    width: 300px;
+    /* altura */
+    height: 150px;
+    /* borde */
+    border:  1px solid black;
+    padding: 10px;
+    /* ajuste reajustar */
+    font-size:  16px;
+}
+
+#readkey{
+    width: 300px;
+    height: 150px;
+    border: 1px solid gray;
+    padding: 10px;
+    font-size:  16px;
+    background-color: #f5f5f5; /*color de fondo*/
+    color: #555; /*color de testo gris*/
+}
